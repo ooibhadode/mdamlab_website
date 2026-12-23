@@ -7,11 +7,18 @@
 # ---------------------------------------------------------------
 
 journal:
+  - title: A 3D BILE formulation for topology optimization of design-dependent pressure-loaded structures considering multi-interpolation schemes
+    authors: O. Ibhadode
+    venue: Computers & Structures
+    details: "334, 108551"
+    year: 2027
+    doi: 10.1016/j.compstruc.2026.108551
+
   - title: Performance evaluation of architected multi-morphological TPMS structures for liquid-cooled heat sinks
     authors: A. Hassanirad, C.C. Kwasi-Effah, O. Ibhadode
     venue: International Journal of Heat and Mass Transfer
     details: "272, 129515"
-    year: 2026
+    year: 2027
     doi: 10.1016/j.ijheatmasstransfer.2026.129515
 
   - title: Microstructural and mechanical characterization of a CMT-WAAM fabricated 17-4PH stainless steel/Inconel 625 bimetallic structure
@@ -34,13 +41,6 @@ journal:
     details: "144, 4621–4644"
     year: 2026
     doi: 10.1007/s00170-026-18105-6
-
-  - title: Thermo-hydraulic performance of uniform and hybrid triply periodic minimal surface (TPMS) heat exchangers
-    authors: A. Hassanirad, C.C. Kwasi-Effah, O. Ibhadode
-    venue: Journal of Advanced Joining Processes
-    details: "12"
-    year: 2025
-    # TODO: add DOI or url
 
   - title: Data-driven parameter optimization for bead geometry in wire arc additive manufacturing of 17-4 PH stainless steel
     authors: M. Irfan, Y.F. Fu, S. Singh, S.U. Butt, A.F. Arif, O. Ibhadode, A. Qureshi
@@ -129,6 +129,7 @@ journal:
   - title: "A post-topology optimization process for overhang elimination in additive manufacturing: design workflow and experimental investigation"
     authors: O. Ibhadode, Z. Zhang, A. Bonakdar, E. Toyserkani
     venue: The International Journal of Advanced Manufacturing Technology
+    details: "129, 221–238"
     year: 2023
     doi: 10.1007/s00170-023-12282-4
 
@@ -163,6 +164,7 @@ journal:
   - title: "TopADD: a 2D/3D integrated topology optimization parallel-computing framework for arbitrary design domains"
     authors: Z. Zhang, O. Ibhadode, A. Bonakdar, E. Toyserkani
     venue: Structural and Multidisciplinary Optimization
+    details: "64, 1701–1723"
     year: 2021
     doi: 10.1007/s00158-021-02917-z
 
@@ -183,12 +185,14 @@ journal:
   - title: Load prediction on metal forming process (tube sinking) using finite element method
     authors: A. Ogbeyemi, I. Okoh, O. Imuero, O. Ibhadode, J. Akpobi
     venue: The International Journal of Advanced Manufacturing Technology
+    details: "114, 2961–2973"
     year: 2021
     doi: 10.1007/s00170-021-06907-9
 
   - title: Topology optimization parallel-computing framework based on the inherent strain method for support structure design in laser powder-bed fusion additive manufacturing
     authors: Z. Zhang, O. Ibhadode, U. Ali, C.F. Dibia, P. Rahnama, A. Bonakdar, E. Toyserkani
     venue: International Journal of Mechanics and Materials in Design
+    details: "16, 897–923"
     year: 2020
     doi: 10.1007/s10999-020-09494-x
 
@@ -234,6 +238,13 @@ journal:
     url: https://www.scientific.net/AMR.824.630
 
 conference:
+  - title: The influence of curvature angle and strut cross-sectional profile on the mechanical performance of additively manufactured dual curved cubic (DCC) lattice structures
+    authors: X. Yin, O. Ibhadode
+    venue: Proceedings of the Holistic Innovation in Additive Manufacturing (HI-AM) Conference
+    details: "2(1)"
+    year: 2026
+    doi: 10.15353/hi-am.v2i1.7660
+
   - title: A hybrid topology optimization and parametric design framework for electrochemical additive manufacturing (ECAM)-enabled field-driven heat sink architectures
     authors: J.N. Orakwe, X. Yin, O. Ibhadode, E. Toyserkani
     venue: 25th IEEE ITherm Conference, Orlando, USA
@@ -255,9 +266,10 @@ conference:
     note: 2nd Place, Best Abstract Award
     year: 2025
 
-  - title: Thermo-hydraulic performance of additively manufactured uniform and hybrid triply periodic minimal surfaces (TPMS) geometries
-    authors: A. Hassanirad, O. Ibhadode, C.C. Kwasi-Effah
-    venue: HI-AM 2025, Waterloo, Canada
+  - title: Thermo-hydraulic performance of uniform and hybrid triply periodic minimal surfaces (TPMS) heat exchangers
+    authors: A. Hassanirad, C.C. Kwasi-Effah, O. Ibhadode
+    venue: Proceedings of the Holistic Innovation in Additive Manufacturing (HI-AM) Conference
+    details: "1(1)"
     year: 2025
     doi: 10.15353/hi-am.v1i1.6777
 
